@@ -1,5 +1,9 @@
 function App() {
-  return <div>DevCollab AI</div>;
+  return (
+    <div className="flex min-h-screen items-center justify-center bg-slate-950">
+      <h1 className="text-5xl font-bold text-cyan-400">DevCollab AI 🚀</h1>
+    </div>
+  );
 }
 
 export default App;
